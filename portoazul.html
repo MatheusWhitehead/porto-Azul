@@ -8,39 +8,41 @@
 </head>
 <body>
     </head>
-        <div class="logotipo">
-        <img src="Título (1).png" alt="Avatar" style="width:15%"> 
-        </div>
         <div class="titulo">
         <h1> Porto Azul Restaurante </h1>
         <h2> Do mar para a sua mesa </h2>
-        <h3> No oceano desde 2015</h3>
         </div>
 
         <div class="banner">
-    <img src="banner.png" alt="">
   </a>
 </div>
         <header>
-            <nav class="navbar md:navbar-expand bg-1">
-                <div class="navegação">
-                    <a class ="navbar-brand1" href="portoazul.html">Inicio</a>
-                    <a class ="navbar-brand2" href="cardapio.html">Cardápio</a>
-                    <a class ="navbar-brand3" href="#footer">Nosso Contato</a>
-                    <a class ="navbar-brand4" href="#h2">Reservar Mesa</a>
-                </div>
+          <section class="logotipo">
+          <div>
+             <img src="Título (1).png" alt="Avatar" style="width:120%"> 
+            
+          </section>
+
+            <nav class="navbar">
+                    <a  href="portoazul.html">Home</a>
+                    <a  href="#portoazul">Cardápio</a>
+                    <a  href="#contato">Reservar Mesa</a>
             </nav>
         </header>
 
+        <section class="sobre" id="sobre">
+
+          <h1> Sobre nós </h1>
+
+          <p> Com 9 anos de história, O Porto Azul Restaurante virou um dos simbolos da gastronomia da baixada santista, oferendo um ambiente encolhedor, com uma cozinha cativante com seus pratos com frutos do mar, peixes de qualidade e mais!</p>
+        </section>
+
         <section id="portoazul">
-      <h2></h2>
-      </section>
 
       <div class="conteiner-cards">
   <article class="card">
-    <header>
       <h2> Peixes frescos no dia: </h2>
-    </header>
+   
 
     <img
       src="OIP.png"
@@ -52,9 +54,8 @@
   </article>
 
   <article class="card">
-    <header>
       <h2> Receitas de casa: </h2>
-    </header>
+    
 
     <img
       src="ourMission-image-block-800x600-1.png"
@@ -65,9 +66,7 @@
   </article>
 
   <article class="card">
-    <header>
       <h2> Ambiente familiar: </h2>
-    </header>
     <img
       src="yew-tree-retreat-restaurants.crdownload.png"
       alt="" />
@@ -79,8 +78,70 @@
     </div>
   </article>
 </div>
+</section>
 
-<section id="h2">
+<section class="cardapio">
+
+  <h2>Cardápio</h2>
+
+ <table border="2">
+        <thead>
+            <tr>
+    <th>Prato</th>
+    <th>Serve</th>
+    <th>Preço</th>
+  </tr>
+  <tr>
+    <td>Moqueca de peixe</td>
+    <td>2 pessoas</td>
+    <td>R$ 138,00</td>
+  </tr>
+  <tr>
+    <td>Camarão na manteiga</td>
+    <td>1 pessoa</td>
+    <td>R$ 128,00</td>
+  </tr>
+  <tr>
+    <td>Peixe grelhado do dia</td>
+    <td>1 pessoa</td>
+    <td>R$ 62,00</td>
+  </tr>
+  <tr>
+    <td>Casquinha de siri</td>
+    <td>Por unidade</td>
+    <td>R$ 24,00</td>
+  </tr>
+    </thead>
+    </table>
+    </section>
+
+    <section class="cards">
+      
+      <img src="moqueca.png" alt="Cardápio" width="300">
+      <p>
+        Moqueca preferida do litoral, preparada na hora.
+      </p>
+
+      <img src="camarao.png" alt="Cardápio" width="300">
+      <p>
+        Camarão na manteiga, com tempero especial no prato.
+      </p>
+
+      <img src="grelhado.png" alt="Cardápio" width="300">
+      <p>
+        Peixe grelhado do dia, feito na grelha de qualidade sem manchas.
+      </p>
+
+      <img src="images.jpg" alt="Cardápio" width="300">
+      <p>
+        Casquinha de siri, sequinho e crocante.
+      </p>
+
+      </section>
+
+
+<section class="contato" id="contato">
+
       <h2>Contato</h2>
 
      
@@ -113,11 +174,6 @@
   </select>
         </p>
 
-        <p>
-          <label for="mensagem">Mensagem:</label>
-          <input type="men" id="Mensagem" name="Mensagem">
-        </p>
-
         <button type="submit">Enviar</button>
         <button type="reset">Limpar</button>
       </form>
@@ -126,10 +182,26 @@
     </section>
   </main>
 
-  <section id="footer">
-  <footer>
-    <p>&copy; Av.Ana Costa - Santos/SP - (13) 903474-0020 - restauportoazul@gmail.com - Terça a sábado das 11H30 até 23H - domingo das 11H30 até 18H </p>
-  </footer>
-  </section>
+<div class="conteiner-cards1">
+  <article class="card1">
+      <h2> Horário de Funcionamento </h2>
+
+    <div class="content1">
+      <p>
+        Terça a Sábado: 11:30 - 23:00 - domingo: 11:30 - 18:00
+      </p>
+    </div>
+  </article>
+
+  <article class="card2">
+      <h2> Localização </h2>
+
+    <div class="content2">
+      <p>
+        Avenida Ana Costa, 932, Gonzaga, Santos/SP
+      </p>
+    </div>
+  </article>
+</div>
 </body>
 </html>

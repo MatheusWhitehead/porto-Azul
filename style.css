@@ -2,84 +2,89 @@
 
 body {
     font-family: 'Source Sans 3', sans-serif;
-    color: white;
-    background-color: #f6efe3;
+    color: #0b2f4a;
+    background-color: #f7d7a1;
+    margin: 0;
+
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #0b2f4a;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+.logotipo img {
+    width: 200px;
 }
 .titulo h1 {
     font-family: 'Lora', sans-serif;
-    color: #0b2f4a;
-    position:absolute; top: 85px; left: 270px;
+    color: #ffffff;
+    position:absolute; top: 40px; left: 220px;
 }
 .titulo h2 {
-    color:#0b2f4a;
-    position:absolute; top: 125px; left: 340px;
+    font-family: 'Lora', sans-serif;
+    color:#ffffff;
+    position:absolute; top: 78px; left: 287px;
     font-size: 20px;
 }
 
 img { 
     max-height: 215px;
 }
-.navegação {
-    color: #e4572e;
-    position: absolute; top: 125px; left: 1600px;
+.navbar  {
+    font-family: 'Lora', sans-serif;
+    text-decoration: none;
+    position: absolute; top: 70px; left: 1200px;
     font-size: 30px;
-    align-items: center;
+   display: inline-flex;
+   background: linear-gradient(1440deg, #f7d7a1, #e4572e);
+   border-radius: 15px;
+   border-collapse: collapse;
+}
+.navbar a {
+    color: #000000;
+    text-decoration: none;
+    margin-right: 20px;
 }
 
 .conteiner-cards {
-    display: grid;
+    display: flex;
     grid-template-columns: repeat(3, 1fr);
-    gap:15px;
-    color: rgb(0, 0, 0);
+    gap:65px;
+    color: rgb(255, 255, 255);
+    justify-content: center; 
+    align-items: stretch; 
+    margin-top: 50px;
+    margin-bottom: 50px;
 }
 .card {
-  border: 4px solid #e4572e;
+  border: 4px solid #0b2f4a;
+  background: linear-gradient(1800deg, #0b2f4a, #e4572e);
   border-radius: 15px;
   display: inline-block;
   max-width: 300px;
-  margin: center;
-  
   display:inline-block;
   grid-template-columns: repeat(auto-fill, minmax(230px, 1px));
   inline-size:300px;
-}
-card {
-    border: 1px solid #e4572e;
-    border-radius: 15px;
-    display: inline-block;
-    position: absolute; top: 300px;
-    color: black;
-}
-table {
-    color: #e4572e;
-    font-weight: 1000px;
-    width: 1880px;
 }
 .card img {
     width: 300px;
     align-self: center;
 }
-section {
-    color:#e4572e
+table {
+    color: #0b2f4a;
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 60px;
+    margin-bottom: 60px;
+    font-size: 20px;
 }
-.navbar-brand1 {
-    position: absolute; right: 390px;
-    color: #e4572e;
-    background: linear-gradient(1240deg, #f6efe3, yellow);
-}
-.navbar-brand2 {
-    position: absolute; right: 195px;
-    color: #e4572e;
-    background: linear-gradient(1240deg, #f6efe3, yellow);
-}
-.navbar-brand3 {
-    position: absolute; right: 0px;
-    color: #e4572e;
-    background: linear-gradient(1240deg, #f6efe3, yellow);
-}
-.navbar-brand4 {
-    position: absolute; left: 90px;
-    color: #e4572e;
+th {
+    color: #0b2f4a;
+    background-color: #e4572e;
 }
 footer {
     color: #e4572e;
@@ -88,10 +93,103 @@ footer {
     position: absolute; left: 650px; top: 25px;
     width: 240px;
 }
-.navbar-brand4 {
-  background: linear-gradient(1240deg, #f6efe3, yellow);
+
+.conteiner-cards1 {
+    color:#e4572e;
+    border: 1px solid #e4572e;
 }
-h3 {
-    color: #0b2f4a;
-    position: absolute; left: 890px; top: 80px;
+.portoazul {
+    display:grid;
+    gap: 15px;
+}
+.contato {
+    display: grid;
+    gap: 15px;
+    margin-top: 90px;
+    margin-bottom: 90px;
+}
+section .contato h2 {
+    color: #000000;
+    font-size: 30px;
+    position: absolute; left: 825px; top: 1140px;
+}
+form {
+    display: flexbox;
+    flex-direction:row;
+    gap: 10px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+button {
+    color: #ffffff;
+    background-color: #0b2f4a;
+    border: 1px solid #0b2f4a;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+label {
+  display: flexbox;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #0b2f4a;
+  padding: 0 4px;
+  color: #ffffff;
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 120px;
+    margin-bottom:120px;
+}
+.conteiner-cards h2 {
+    color: #000000;
+    font-size: 20px;
+    text-align: center;
+}
+.conteiner-cards p{
+    color: #f0f0f0;
+}
+.conteiner-cards1 {
+    display: flex;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 250px;
+    border-radius: 50px;
+    color: #000000;
+    justify-content: center; 
+    align-items: stretch; 
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.cardapio h2 {
+    font-size: 30px;
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    font-family: 'Lora', sans-serif;
+}
+.contato h2 {
+    font-size: 30px;
+    text-align: center;
+    margin-top: 2px;
+    margin-bottom: 50px;
+    font-family: 'Lora', sans-serif;
+}
+input, textarea {
+    padding: 12px;
+    border: 1px solid #0b2f4a;
+    font-family: inherit;
+}
+.sobre {
+    margin-top: 30px;
+    margin-bottom: 80px;
+}
+.sobre h1 {
+    font-size: 45px;
+    text-align: center;
+}
+.sobre p {
+    font-size: 25px;
 }
